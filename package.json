@@ -1,0 +1,14 @@
+{
+  "name": "aether-study-hub",
+  "version": "1.0.0",
+  "description": "Sleek and beautiful Study Planner Suite with Todo, Pomodoro, Flashcards, and Quizzes",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
