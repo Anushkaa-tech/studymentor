@@ -1,4 +1,4 @@
-# Study Mentor (formerly Aether Study Hub)
+# Study Planner # 
 
 A sleek, beautiful, and feature-rich Study Planner Suite designed to boost your productivity. Study Mentor combines task management, time tracking, active recall, and knowledge testing into a single, seamless application.
 
